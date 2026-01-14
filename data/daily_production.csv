@@ -1,0 +1,10 @@
+date,product,factory,line,machine,units_produced,hours_used
+2025-10-01,GearBox,Factory-A,Line-A,M1,120,6
+2025-10-01,GearBox,Factory-A,Line-A,M2,100,5
+2025-10-01,Axle,Factory-A,Line-B,M3,80,4
+2025-10-02,GearBox,Factory-A,Line-A,M1,130,6.5
+2025-10-02,GearBox,Factory-A,Line-A,M2,110,5.5
+2025-10-02,Axle,Factory-A,Line-B,M3,85,4.2
+2025-10-03,GearBox,Factory-B,Line-A,M1,125,6.2
+2025-10-03,GearBox,Factory-B,Line-A,M2,105,5.1
+2025-10-03,Axle,Factory-B,Line-B,M3,90,4.6
